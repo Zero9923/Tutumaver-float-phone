@@ -34,7 +34,7 @@ public class MainActivity extends BridgeActivity {
   super.onCreate(state);
   WindowCompat.setDecorFitsSystemWindows(getWindow(), true);
   WindowInsetsControllerCompat controller = WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
-  controller.hide(WindowInsetsCompat.Type.statusBars());
+  controller.show(WindowInsetsCompat.Type.statusBars());
   controller.setSystemBarsBehavior(WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
  }
  public void applyResource(){
